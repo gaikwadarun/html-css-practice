@@ -1,0 +1,27 @@
+
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  basic-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Print Message
+        run: echo "Hello! GitHub Actions is working."
+
+      - name: Check Current Directory
+        run: pwd
+
+      - name: List Files
+        run: ls -la
+
+      - name: Show Date
+        run: date
