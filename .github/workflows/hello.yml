@@ -1,5 +1,5 @@
 
-name: My First GitHub Actions Workflow
+name: Simple CI CD Pipeline
 
 on:
   push:
@@ -7,21 +7,20 @@ on:
       - main
 
 jobs:
-  basic-job:
+  build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
 
-      - name: Print Message
-        run: echo "My name is khan and i am not a terririst"
+      - name: Build
+        run: echo "Application Build Successful"
 
-      - name: Check Current Directory
-        run: pwd
+      - name: Test
+        run: echo "Application Testing Successful"
 
-      - name: List Files
-        run: ls -la
+      - name: Deploy
+        run: echo "Application Deployed Successfully"
 
-      - name: Show Date
-        run: date
+
